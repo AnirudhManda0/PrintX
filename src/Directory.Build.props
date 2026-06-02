@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Local machine workaround: use installed .NET 4.x runtime assemblies when the
+         .NET Framework 4.8 Developer Pack reference assemblies are not installed. -->
+    <FrameworkPathOverride Condition="'$(FrameworkPathOverride)' == '' and Exists('C:\Windows\Microsoft.NET\Framework\v4.0.30319\mscorlib.dll')">C:\Windows\Microsoft.NET\Framework\v4.0.30319</FrameworkPathOverride>
+  </PropertyGroup>
+</Project>

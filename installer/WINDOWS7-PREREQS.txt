@@ -1,0 +1,74 @@
+=====================================================
+PrintX — Windows 7 Prerequisites
+=====================================================
+
+PrintX requires .NET Framework 4.8 to run.
+On Windows 10 and later, .NET 4.8 is usually
+already installed or is included in the PrintX
+installer automatically.
+
+On Windows 7 SP1, you may need to install several
+Windows Updates BEFORE .NET Framework 4.8 can be
+installed. These updates must be installed in order
+with a restart between each one.
+
+=====================================================
+Required Updates (install in this order)
+=====================================================
+
+1. KB3020369 — Servicing Stack Update
+   Download: https://www.catalog.update.microsoft.com/Search.aspx?q=KB3020369
+
+2. KB3125574 — Convenience Rollup
+   Download: https://www.catalog.update.microsoft.com/Search.aspx?q=KB3125574
+
+3. KB4474419 — SHA-2 Code Signing Support
+   Download: https://www.catalog.update.microsoft.com/Search.aspx?q=KB4474419
+
+4. KB4490628 — Servicing Stack Update for SHA-2
+   Download: https://www.catalog.update.microsoft.com/Search.aspx?q=KB4490628
+
+=====================================================
+After Installing Updates
+=====================================================
+
+1. Restart the computer after each update.
+2. Run the PrintX installer again.
+3. The installer will automatically install
+   .NET Framework 4.8 if it is not present.
+
+=====================================================
+Offline .NET Framework 4.8 Installer
+=====================================================
+
+If you need to install .NET Framework 4.8 manually,
+the official Microsoft offline installer can be
+downloaded from:
+
+  https://go.microsoft.com/fwlink/?LinkId=2085155
+
+File: ndp48-x86-x64-allos-enu.exe
+Size: approximately 120 MB
+
+Run it with:
+  ndp48-x86-x64-allos-enu.exe /q /norestart
+
+=====================================================
+Minimum System Requirements
+=====================================================
+
+- Windows 7 SP1 (with updates listed above)
+- Windows 8.1
+- Windows 10
+- Windows 11
+- 512 MB RAM minimum
+- 50 MB disk space for PrintX
+- Additional 300 MB for .NET Framework 4.8 if
+  not already installed
+
+=====================================================
+Support
+=====================================================
+
+If you encounter any issues during installation,
+please contact your PrintX administrator.

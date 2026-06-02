@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrintXCore", "PrintXCore\PrintXCore.csproj", "{2B912A20-8C73-4DBF-9A5A-0B9D8A1E8C01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrintXService", "PrintXService\PrintXService.csproj", "{A0A7FA74-3860-4D12-9E6F-7E56A4D3F102}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrintXAdmin", "PrintXAdmin\PrintXAdmin.csproj", "{D8B4EB0D-2D5A-4F4C-82B8-6F0A2F2CE203}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B912A20-8C73-4DBF-9A5A-0B9D8A1E8C01}.Debug|x86.ActiveCfg = Debug|x86
+		{2B912A20-8C73-4DBF-9A5A-0B9D8A1E8C01}.Debug|x86.Build.0 = Debug|x86
+		{2B912A20-8C73-4DBF-9A5A-0B9D8A1E8C01}.Release|x86.ActiveCfg = Release|x86
+		{2B912A20-8C73-4DBF-9A5A-0B9D8A1E8C01}.Release|x86.Build.0 = Release|x86
+		{A0A7FA74-3860-4D12-9E6F-7E56A4D3F102}.Debug|x86.ActiveCfg = Debug|x86
+		{A0A7FA74-3860-4D12-9E6F-7E56A4D3F102}.Debug|x86.Build.0 = Debug|x86
+		{A0A7FA74-3860-4D12-9E6F-7E56A4D3F102}.Release|x86.ActiveCfg = Release|x86
+		{A0A7FA74-3860-4D12-9E6F-7E56A4D3F102}.Release|x86.Build.0 = Release|x86
+		{D8B4EB0D-2D5A-4F4C-82B8-6F0A2F2CE203}.Debug|x86.ActiveCfg = Debug|x86
+		{D8B4EB0D-2D5A-4F4C-82B8-6F0A2F2CE203}.Debug|x86.Build.0 = Debug|x86
+		{D8B4EB0D-2D5A-4F4C-82B8-6F0A2F2CE203}.Release|x86.ActiveCfg = Release|x86
+		{D8B4EB0D-2D5A-4F4C-82B8-6F0A2F2CE203}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
