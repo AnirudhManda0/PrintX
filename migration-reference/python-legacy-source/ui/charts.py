@@ -145,7 +145,7 @@ class ContributionChart(QWidget):
             painter.setPen(text_pen)
             painter.drawText(
                 rect.left(),
-                y + 38,
+                y + 36,
                 rect.width() - 20,
                 18,
                 Qt.AlignRight | Qt.AlignVCenter,
